@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #f7f7f5;
+  --surface: #ffffff;
+  --border: #e4e4e0;
+  --ink: #14151a;
+  --ink-muted: #6b6d76;
+  --accent: #2c4be0;
+  --accent-ink: #ffffff;
+  --status-processing: #b98900;
+  --status-processing-bg: #fbf1da;
+  --status-done: #1e8e5a;
+  --status-done-bg: #e4f3ea;
+  --status-failed: #c6382e;
+  --status-failed-bg: #fbe9e7;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-status-processing: var(--status-processing);
+  --color-status-processing-bg: var(--status-processing-bg);
+  --color-status-done: var(--status-done);
+  --color-status-done-bg: var(--status-done-bg);
+  --color-status-failed: var(--status-failed);
+  --color-status-failed-bg: var(--status-failed-bg);
+  --font-display: var(--font-archivo);
+  --font-body: var(--font-inter);
+  --font-mono: var(--font-plex-mono);
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+@keyframes status-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.status-spin {
+  animation: status-spin 1s linear infinite;
+}
