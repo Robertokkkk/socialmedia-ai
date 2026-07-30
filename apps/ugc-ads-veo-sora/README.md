@@ -39,3 +39,5 @@ Fixed list in `lib/clients.ts` — add a client by adding a row.
 
 A single shared password (`APP_PASSWORD`) gates the whole app via `proxy.ts`.
 Good enough for an internal team tool; not meant for anything more sensitive.
+
+<!-- trigger fresh Vercel build after Root Directory fix -->
